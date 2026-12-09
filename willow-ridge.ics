@@ -6,64 +6,57 @@ METHOD:PUBLISH
 X-WR-CALNAME:Willow Ridge Elementary Lunch Menu
 X-WR-CALDESC:Lunch menus for Willow Ridge Elementary.
 BEGIN:VEVENT
-UID:willow-ridge-2026-12-08@grandledge
-DTSTAMP:20261208T063550Z
-DTSTART;VALUE=DATE:20261208
-SUMMARY:Personal Galaxy Cheese Pizza
-DESCRIPTION:Full menu:\nPersonal Galaxy Cheese Pizza\nMuffin Fun Lunch- Blueberry Muffin with Yogurt\, String Cheese and Goldfish\nCinnamon Applesauce\nRaisins\nFresh Broccoli Florets\nFresh Cauliflower Florets\nMilk\nKetchup\nLight Ranch Dressing
-END:VEVENT
-BEGIN:VEVENT
 UID:willow-ridge-2026-12-09@grandledge
-DTSTAMP:20261208T063550Z
+DTSTAMP:20261209T042706Z
 DTSTART;VALUE=DATE:20261209
 SUMMARY:Tempura Style Chicken Nuggets
 DESCRIPTION:Full menu:\nTempura Style Chicken Nuggets\nMuffin Fun Lunch- Blueberry Muffin with Yogurt\, String Cheese and Goldfish\nFresh Banana\nChilled Diced Pears\nFresh Cherry Tomatoes\nSliced Cucumbers\nMilk\nKetchup\nLight Ranch Dressing
 END:VEVENT
 BEGIN:VEVENT
 UID:willow-ridge-2026-12-10@grandledge
-DTSTAMP:20261208T063550Z
+DTSTAMP:20261209T042706Z
 DTSTART;VALUE=DATE:20261210
 SUMMARY:Whole Grain French Toast Sticks
 DESCRIPTION:Full menu:\nWhole Grain French Toast Sticks\nChicken Sausage Patty\nMuffin Fun Lunch- Blueberry Muffin with Yogurt\, String Cheese and Goldfish\nFresh Whole Apple Gala\nMandarin Oranges\nFresh Carrots\nFresh Celery Sticks\nMilk\nKetchup\nLight Ranch Dressing\nBreakfast Syrup
 END:VEVENT
 BEGIN:VEVENT
 UID:willow-ridge-2026-12-11@grandledge
-DTSTAMP:20261208T063550Z
+DTSTAMP:20261209T042706Z
 DTSTART;VALUE=DATE:20261211
 SUMMARY:Classic Chicken Sandwich
 DESCRIPTION:Full menu:\nClassic Chicken Sandwich\nMuffin Fun Lunch- Blueberry Muffin with Yogurt\, String Cheese and Goldfish\nFresh Orange Wedges\nChilled Peaches\nTossed Salad\nSliced Cucumbers\nBaked Beans\nMilk\nKetchup\nLight Ranch Dressing\nBarbecue Sauce\nMustard Packet\nMayonnaise
 END:VEVENT
 BEGIN:VEVENT
 UID:willow-ridge-2026-12-14@grandledge
-DTSTAMP:20261208T063550Z
+DTSTAMP:20261209T042706Z
 DTSTART;VALUE=DATE:20261214
 SUMMARY:Cheese Stuffed Breadsticks
 DESCRIPTION:Full menu:\nCheese Stuffed Breadsticks\nBuild Your Own Pizza- Flatbread\, Marinara & Mozzarella Cheese\nSliced Fresh Apples\nPineapple Tidbits\nFresh Carrots\nSeasoned Corn\nMilk\nKetchup\nLight Ranch Dressing
 END:VEVENT
 BEGIN:VEVENT
 UID:willow-ridge-2026-12-15@grandledge
-DTSTAMP:20261208T063550Z
+DTSTAMP:20261209T042706Z
 DTSTART;VALUE=DATE:20261215
 SUMMARY:Mini Confetti Pancakes
 DESCRIPTION:Full menu:\nMini Confetti Pancakes\nChicken Sausage Patty\nBuild Your Own Pizza- Flatbread\, Marinara & Mozzarella Cheese\nCinnamon Applesauce\nCherry Craisins\nBaked Apple Slices\nFresh Broccoli Florets\nFresh Cauliflower Florets\nMilk\nKetchup\nLight Ranch Dressing\nBreakfast Syrup
 END:VEVENT
 BEGIN:VEVENT
 UID:willow-ridge-2026-12-16@grandledge
-DTSTAMP:20261208T063550Z
+DTSTAMP:20261209T042706Z
 DTSTART;VALUE=DATE:20261216
 SUMMARY:Chicken Tenders
 DESCRIPTION:Full menu:\nChicken Tenders\nBuild Your Own Pizza- Flatbread\, Marinara & Mozzarella Cheese\nFresh Banana\nChilled Diced Pears\nFresh Cherry Tomatoes\nSliced Cucumbers\nMilk\nKetchup\nLight Ranch Dressing\nBarbecue Sauce\nMustard Packet\nMayonnaise
 END:VEVENT
 BEGIN:VEVENT
 UID:willow-ridge-2026-12-17@grandledge
-DTSTAMP:20261208T063550Z
+DTSTAMP:20261209T042706Z
 DTSTART;VALUE=DATE:20261217
 SUMMARY:Classic Cheeseburger in Bun
 DESCRIPTION:Full menu:\nClassic Cheeseburger in Bun\nBuild Your Own Pizza- Flatbread\, Marinara & Mozzarella Cheese\nFresh Whole Apple Gala\nMandarin Oranges\nFresh Carrots\nFresh Celery Sticks\nMilk\nKetchup\nLight Ranch Dressing
 END:VEVENT
 BEGIN:VEVENT
 UID:willow-ridge-2026-12-18@grandledge
-DTSTAMP:20261208T063550Z
+DTSTAMP:20261209T042706Z
 DTSTART;VALUE=DATE:20261218
 SUMMARY:Beef Hot Dog on Whole Wheat Bun
 DESCRIPTION:Full menu:\nBeef Hot Dog on Whole Wheat Bun\nBuild Your Own Pizza- Flatbread\, Marinara & Mozzarella Cheese\nFresh Orange Wedges\nChilled Peaches\nTossed Salad\nSliced Cucumbers\nBaked Beans\nMilk\nKetchup\nLight Ranch Dressing\nBarbecue Sauce\nMustard Packet\nMayonnaise
