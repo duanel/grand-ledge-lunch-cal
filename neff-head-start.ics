@@ -6,45 +6,59 @@ METHOD:PUBLISH
 X-WR-CALNAME:Neff- Head Start Lunch Menu
 X-WR-CALDESC:Lunch menus for Neff- Head Start.
 BEGIN:VEVENT
-UID:neff-head-start-2026-12-09@grandledge
-DTSTAMP:20261209T042703Z
-DTSTART;VALUE=DATE:20261209
-SUMMARY:Tempura Style Chicken Nuggets
-DESCRIPTION:Full menu:\nTempura Style Chicken Nuggets\nFresh Banana\nSliced Cucumbers\nKetchup Packet\nRanch Dressing\nBarbecue Sauce\nMilk
-END:VEVENT
-BEGIN:VEVENT
 UID:neff-head-start-2026-12-10@grandledge
-DTSTAMP:20261209T042703Z
+DTSTAMP:20261210T083929Z
 DTSTART;VALUE=DATE:20261210
 SUMMARY:Whole Grain French Toast Sticks
 DESCRIPTION:Full menu:\nWhole Grain French Toast Sticks\nLow Fat Mozzarella String Cheese\nChicken Sausage Patty\nChilled Mandarin Oranges\nSeasoned Carrots\nNatural Breakfast Syrup\nMilk
 END:VEVENT
 BEGIN:VEVENT
 UID:neff-head-start-2026-12-14@grandledge
-DTSTAMP:20261209T042703Z
+DTSTAMP:20261210T083929Z
 DTSTART;VALUE=DATE:20261214
 SUMMARY:Personal Galaxy Cheese Pizza
 DESCRIPTION:Full menu:\nPersonal Galaxy Cheese Pizza\nFresh Apple Slices\nSeasoned Corn\nMilk
 END:VEVENT
 BEGIN:VEVENT
 UID:neff-head-start-2026-12-15@grandledge
-DTSTAMP:20261209T042703Z
+DTSTAMP:20261210T083929Z
 DTSTART;VALUE=DATE:20261215
 SUMMARY:Mini Blueberry Pancakes
 DESCRIPTION:Full menu:\nMini Blueberry Pancakes\nLow Fat Mozzarella String Cheese\nChicken Sausage Patty\nChilled Peaches\nSavory Green Beans\nNatural Breakfast Syrup\nMilk
 END:VEVENT
 BEGIN:VEVENT
 UID:neff-head-start-2026-12-16@grandledge
-DTSTAMP:20261209T042703Z
+DTSTAMP:20261210T083929Z
 DTSTART;VALUE=DATE:20261216
 SUMMARY:Chicken Tenders
 DESCRIPTION:Full menu:\nChicken Tenders\nFresh Banana\nSliced Cucumbers\nKetchup Packet\nRanch Dressing\nBarbecue Sauce\nMilk
 END:VEVENT
 BEGIN:VEVENT
 UID:neff-head-start-2026-12-17@grandledge
-DTSTAMP:20261209T042703Z
+DTSTAMP:20261210T083929Z
 DTSTART;VALUE=DATE:20261217
 SUMMARY:Classic Cheeseburger in Bun
 DESCRIPTION:Full menu:\nClassic Cheeseburger in Bun\nChilled Mandarin Oranges\nSeasoned Carrots\nKetchup Packet\nRanch Dressing\nBarbecue Sauce\nMilk
+END:VEVENT
+BEGIN:VEVENT
+UID:neff-head-start-2027-01-05@grandledge
+DTSTAMP:20261210T083929Z
+DTSTART;VALUE=DATE:20270105
+SUMMARY:Cheesy French Bread Pizza
+DESCRIPTION:Full menu:\nCheesy French Bread Pizza\nChilled Peaches\nSavory Green Beans\nMilk
+END:VEVENT
+BEGIN:VEVENT
+UID:neff-head-start-2027-01-06@grandledge
+DTSTAMP:20261210T083929Z
+DTSTART;VALUE=DATE:20270106
+SUMMARY:Mini  French Toast
+DESCRIPTION:Full menu:\nMini  French Toast\nLow Fat Mozzarella String Cheese\nChicken Sausage Patty\nFresh Banana\nSliced Cucumbers\nNatural Breakfast Syrup\nMilk
+END:VEVENT
+BEGIN:VEVENT
+UID:neff-head-start-2027-01-07@grandledge
+DTSTAMP:20261210T083929Z
+DTSTART;VALUE=DATE:20270107
+SUMMARY:Low Fat Mozzarella String Cheese
+DESCRIPTION:Full menu:\nLow Fat Mozzarella String Cheese\nRaspberry Rainbow Yogurt\nSoft Baked Pretzel\nChilled Mandarin Oranges\nFresh Celery Sticks\nMilk
 END:VEVENT
 END:VCALENDAR
