@@ -6,73 +6,73 @@ METHOD:PUBLISH
 X-WR-CALNAME:Wacousta Elementary Lunch Menu
 X-WR-CALDESC:Lunch menus for Wacousta Elementary.
 BEGIN:VEVENT
-UID:wacousta-2026-12-16@grandledge
-DTSTAMP:20261216T090225Z
-DTSTART;VALUE=DATE:20261216
-SUMMARY:Chicken Tenders
-DESCRIPTION:Full menu:\nChicken Tenders\nBuild Your Own Pizza- Flatbread\, Marinara & Mozzarella Cheese\nFresh Banana\nChilled Diced Pears\nFresh Cherry Tomatoes\nSliced Cucumbers\nMilk\nKetchup\nLight Ranch Dressing\nBarbecue Sauce\nMustard Packet\nMayonnaise
-END:VEVENT
-BEGIN:VEVENT
 UID:wacousta-2026-12-17@grandledge
-DTSTAMP:20261216T090225Z
+DTSTAMP:20261217T011328Z
 DTSTART;VALUE=DATE:20261217
 SUMMARY:Classic Cheeseburger in Bun
 DESCRIPTION:Full menu:\nClassic Cheeseburger in Bun\nBuild Your Own Pizza- Flatbread\, Marinara & Mozzarella Cheese\nFresh Whole Apple Gala\nMandarin Oranges\nFresh Carrots\nFresh Celery Sticks\nMilk\nKetchup\nLight Ranch Dressing
 END:VEVENT
 BEGIN:VEVENT
 UID:wacousta-2026-12-18@grandledge
-DTSTAMP:20261216T090225Z
+DTSTAMP:20261217T011328Z
 DTSTART;VALUE=DATE:20261218
 SUMMARY:Beef Hot Dog on Whole Wheat Bun
 DESCRIPTION:Full menu:\nBeef Hot Dog on Whole Wheat Bun\nBuild Your Own Pizza- Flatbread\, Marinara & Mozzarella Cheese\nFresh Orange Wedges\nChilled Peaches\nTossed Salad\nSliced Cucumbers\nBaked Beans\nMilk\nKetchup\nLight Ranch Dressing\nBarbecue Sauce\nMustard Packet\nMayonnaise
 END:VEVENT
 BEGIN:VEVENT
 UID:wacousta-2027-01-05@grandledge
-DTSTAMP:20261216T090225Z
+DTSTAMP:20261217T011328Z
 DTSTART;VALUE=DATE:20270105
 SUMMARY:Cheesy French Bread Pizza
 DESCRIPTION:Full menu:\nCheesy French Bread Pizza\nPretzel Fun Lunch- Soft Pretzel\, Yogurt and String Cheese\nCinnamon Applesauce\nRaisins\nFresh Broccoli Florets\nFresh Cauliflower Florets\nSmile Potatoes\nMilk\nKetchup\nLight Ranch Dressing
 END:VEVENT
 BEGIN:VEVENT
 UID:wacousta-2027-01-06@grandledge
-DTSTAMP:20261216T090225Z
+DTSTAMP:20261217T011328Z
 DTSTART;VALUE=DATE:20270106
 SUMMARY:Mini  French Toast
 DESCRIPTION:Full menu:\nMini  French Toast\nChicken Sausage Patty\nPretzel Fun Lunch- Soft Pretzel\, Yogurt and String Cheese\nFresh Banana\nChilled Diced Pears\nFresh Cherry Tomatoes\nSliced Cucumbers\nMilk\nKetchup\nLight Ranch Dressing\nBreakfast Syrup
 END:VEVENT
 BEGIN:VEVENT
 UID:wacousta-2027-01-07@grandledge
-DTSTAMP:20261216T090225Z
+DTSTAMP:20261217T011328Z
 DTSTART;VALUE=DATE:20270107
 SUMMARY:Mini Turkey Corn Dogs
 DESCRIPTION:Full menu:\nMini Turkey Corn Dogs\nPretzel Fun Lunch- Soft Pretzel\, Yogurt and String Cheese\nFresh Whole Apple Gala\nMandarin Oranges\nFresh Carrots\nFresh Celery Sticks\nMilk\nKetchup\nLight Ranch Dressing\nBarbecue Sauce\nMustard Packet\nMayonnaise
 END:VEVENT
 BEGIN:VEVENT
 UID:wacousta-2027-01-08@grandledge
-DTSTAMP:20261216T090225Z
+DTSTAMP:20261217T011328Z
 DTSTART;VALUE=DATE:20270108
 SUMMARY:Popcorn Chicken
 DESCRIPTION:Full menu:\nPopcorn Chicken\nPretzel Fun Lunch- Soft Pretzel\, Yogurt and String Cheese\nFresh Orange Wedges\nChilled Peaches\nTossed Salad\nSliced Cucumbers\nMilk\nKetchup\nLight Ranch Dressing
 END:VEVENT
 BEGIN:VEVENT
 UID:wacousta-2027-01-11@grandledge
-DTSTAMP:20261216T090225Z
+DTSTAMP:20261217T011328Z
 DTSTART;VALUE=DATE:20270111
 SUMMARY:Breaded Chicken Drumstick
 DESCRIPTION:Full menu:\nBreaded Chicken Drumstick\nMini Whole Grain Biscuit\nSoy Butter & Jelly with Cheez-Its and String Cheese\nSliced Fresh Apples\nPineapple Tidbits\nFresh Carrots\nSeasoned Corn\nMashed Potatoes\nMilk\nKetchup\nLight Ranch Dressing
 END:VEVENT
 BEGIN:VEVENT
 UID:wacousta-2027-01-12@grandledge
-DTSTAMP:20261216T090225Z
+DTSTAMP:20261217T011328Z
 DTSTART;VALUE=DATE:20270112
 SUMMARY:Cheese Pizza Cruncher
 DESCRIPTION:Full menu:\nCheese Pizza Cruncher\nSoy Butter & Jelly with Cheez-Its and String Cheese\nCinnamon Applesauce\nCherry Craisins\nFresh Broccoli Florets\nFresh Cauliflower Florets\nMilk\nKetchup\nLight Ranch Dressing\nBarbecue Sauce\nMustard Packet\nMayonnaise
 END:VEVENT
 BEGIN:VEVENT
 UID:wacousta-2027-01-13@grandledge
-DTSTAMP:20261216T090225Z
+DTSTAMP:20261217T011328Z
 DTSTART;VALUE=DATE:20270113
 SUMMARY:Toasted Cheese Sandwich
 DESCRIPTION:Full menu:\nToasted Cheese Sandwich\nSoy Butter & Jelly with Cheez-Its and String Cheese\nFresh Banana\nChilled Diced Pears\nFresh Cherry Tomatoes\nSliced Cucumbers\nMilk\nKetchup\nLight Ranch Dressing
+END:VEVENT
+BEGIN:VEVENT
+UID:wacousta-2027-01-14@grandledge
+DTSTAMP:20261217T011328Z
+DTSTART;VALUE=DATE:20270114
+SUMMARY:Blueberry Bash Waffles
+DESCRIPTION:Full menu:\nBlueberry Bash Waffles\nChicken Sausage Patty\nSoy Butter & Jelly with Cheez-Its and String Cheese\nFresh Whole Apple Gala\nMandarin Oranges\nFresh Carrots\nFresh Celery Sticks\nMilk\nKetchup\nLight Ranch Dressing\nBreakfast Syrup
 END:VEVENT
 END:VCALENDAR
