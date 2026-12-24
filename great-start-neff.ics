@@ -7,65 +7,72 @@ X-WR-CALNAME:Neff- Great Start Lunch Menu
 X-WR-CALDESC:Lunch menus for Neff- Great Start.
 BEGIN:VEVENT
 UID:great-start-neff-2027-01-05@grandledge
-DTSTAMP:20261223T235433Z
+DTSTAMP:20261224T235053Z
 DTSTART;VALUE=DATE:20270105
 SUMMARY:Cheesy French Bread Pizza
 DESCRIPTION:Full menu:\nCheesy French Bread Pizza\nChilled Peaches\nSavory Green Beans\nMilk
 END:VEVENT
 BEGIN:VEVENT
 UID:great-start-neff-2027-01-06@grandledge
-DTSTAMP:20261223T235433Z
+DTSTAMP:20261224T235053Z
 DTSTART;VALUE=DATE:20270106
 SUMMARY:Mini  French Toast
 DESCRIPTION:Full menu:\nMini  French Toast\nLow Fat Mozzarella String Cheese\nChicken Sausage Patty\nFresh Banana\nSliced Cucumbers\nNatural Breakfast Syrup\nMilk
 END:VEVENT
 BEGIN:VEVENT
 UID:great-start-neff-2027-01-07@grandledge
-DTSTAMP:20261223T235433Z
+DTSTAMP:20261224T235053Z
 DTSTART;VALUE=DATE:20270107
 SUMMARY:Low Fat Mozzarella String Cheese
 DESCRIPTION:Full menu:\nLow Fat Mozzarella String Cheese\nRaspberry Rainbow Yogurt\nSoft Baked Pretzel\nChilled Mandarin Oranges\nFresh Celery Sticks\nMilk
 END:VEVENT
 BEGIN:VEVENT
 UID:great-start-neff-2027-01-11@grandledge
-DTSTAMP:20261223T235433Z
+DTSTAMP:20261224T235053Z
 DTSTART;VALUE=DATE:20270111
 SUMMARY:Cheddar Cheese Cubes
 DESCRIPTION:Full menu:\nCheddar Cheese Cubes\nWhole Grain Cheez-It Crackers\nSoy Butter & Grape Jelly Sandwich\nFresh Apple Slices\nFresh Celery Sticks\nMilk
 END:VEVENT
 BEGIN:VEVENT
 UID:great-start-neff-2027-01-12@grandledge
-DTSTAMP:20261223T235433Z
+DTSTAMP:20261224T235053Z
 DTSTART;VALUE=DATE:20270112
 SUMMARY:Cheese Pizza Cruncher
 DESCRIPTION:Full menu:\nCheese Pizza Cruncher\nChilled Peaches\nSavory Green Beans\nMilk
 END:VEVENT
 BEGIN:VEVENT
 UID:great-start-neff-2027-01-13@grandledge
-DTSTAMP:20261223T235433Z
+DTSTAMP:20261224T235053Z
 DTSTART;VALUE=DATE:20270113
 SUMMARY:Toasted Cheese Sandwich
 DESCRIPTION:Full menu:\nToasted Cheese Sandwich\nFresh Banana\nSliced Cucumbers\nMilk
 END:VEVENT
 BEGIN:VEVENT
 UID:great-start-neff-2027-01-14@grandledge
-DTSTAMP:20261223T235433Z
+DTSTAMP:20261224T235053Z
 DTSTART;VALUE=DATE:20270114
 SUMMARY:Blueberry Bash Waffles
 DESCRIPTION:Full menu:\nBlueberry Bash Waffles\nLow Fat Mozzarella String Cheese\nChicken Sausage Patty\nChilled Mandarin Oranges\nSeasoned Carrots\nNatural Breakfast Syrup\nMilk
 END:VEVENT
 BEGIN:VEVENT
 UID:great-start-neff-2027-01-19@grandledge
-DTSTAMP:20261223T235433Z
+DTSTAMP:20261224T235053Z
 DTSTART;VALUE=DATE:20270119
 SUMMARY:Whole Grain Blueberry Muffin
 DESCRIPTION:Full menu:\nWhole Grain Blueberry Muffin\nCheddar Goldfish Crackers\nLow Fat Mozzarella String Cheese\nRaspberry Rainbow Yogurt\nChilled Peaches\nFresh Celery Sticks\nMilk
 END:VEVENT
 BEGIN:VEVENT
 UID:great-start-neff-2027-01-20@grandledge
-DTSTAMP:20261223T235433Z
+DTSTAMP:20261224T235053Z
 DTSTART;VALUE=DATE:20270120
 SUMMARY:Tempura Style Chicken Nuggets
 DESCRIPTION:Full menu:\nTempura Style Chicken Nuggets\nFresh Banana\nSliced Cucumbers\nKetchup Packet\nRanch Dressing\nBarbecue Sauce\nMilk
+END:VEVENT
+BEGIN:VEVENT
+UID:great-start-neff-2027-01-21@grandledge
+DTSTAMP:20261224T235053Z
+DTSTART;VALUE=DATE:20270121
+SUMMARY:Whole Grain French Toast Sticks
+DESCRIPTION:Full menu:\nWhole Grain French Toast Sticks\nLow Fat Mozzarella String Cheese\nChicken Sausage Patty\nChilled Mandarin Oranges\nSeasoned Carrots\nNatural Breakfast Syrup\nMilk
 END:VEVENT
 END:VCALENDAR
